@@ -2,6 +2,8 @@
 
 ## Código fuente integrado de SELECTA
 
+Esta versión reúne las funciones descritas en [V1.0](./Programa_principal%20V1.0.md), [V2.0](./Programa_principal%20V2.0.md) y [V3.0](./Programa_principal%20V3.0.md), además del monitoreo web. Es el paquete integrado recuperado, no una reconstrucción del firmware instalado.
+
 | Archivo | Función |
 |---|---|
 | [interfazMateriales.py](./Source%20code/deteccionMateriales/interfazMateriales.py) | Interfaz Tkinter, detección YOLO y coordinación del proceso. |
@@ -14,7 +16,20 @@
 | [selecta_web.py](./Source%20code/deteccionMateriales/selecta_web.py) | Puente HTTP local de solo lectura. |
 | [configuracion.json](./Source%20code/deteccionMateriales/configuracion.json) | Parámetros de clasificación y calibración recuperados. |
 | [requirements.txt](./Source%20code/deteccionMateriales/requirements.txt) | Dependencias de Python del paquete. |
-| [clasificados.csv](./Source%20code/deteccionMateriales/clasificados.csv) | Registro incluido de reconocimientos, no de depósitos físicos verificados. |
+| [clasificados.csv](./Evidencias%20de%20pruebas/clasificados.csv) | Registro incluido de reconocimientos, no de depósitos físicos verificados. |
+
+## Incorporación del monitoreo web
+
+El programa Python registra las decisiones `PASO` en `Monitor.decision`. El servicio HTTP local escucha en `127.0.0.1:8765`; la interfaz React consulta los datos mediante el proxy de Vite. Fragmento original del servicio web:
+
+```typescript
+        const r = await fetch('/api/selecta/snapshot', { cache: 'no-store', signal: AbortSignal.timeout(2500) })
+        if (!r.ok) throw new Error('Sin conexión')
+        const x = await r.json()
+        s = {...s, link:true, online:x.online === true, lastSeen:x.lastSeen, events:x.events, error:undefined}
+```
+
+[Documentación y acceso de la aplicación web](./URL%20APP%20WEB%20VFINAL.md).
 
 ## Secuencia de operación
 

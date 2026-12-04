@@ -59,4 +59,4 @@ Pon la URL final en `VITE_PUBLIC_URL`, vuelve a compilar/desplegar: Ajustes → 
 Módulo de pesaje (celda de carga): solo tarjeta «Próximamente», sin datos de peso.
 
 ## Integración local actualizada
-Consulta ../LEEME_PRIMERO.txt. El modo hardware usa el puente HTTP Python local, no Firebase. Las instrucciones Firebase anteriores son referencia histórica.
+Consulta [Guía rápida](../../README.md#puesta-en-marcha). El modo hardware usa el puente HTTP Python local, no Firebase. Las instrucciones Firebase anteriores son referencia histórica.
