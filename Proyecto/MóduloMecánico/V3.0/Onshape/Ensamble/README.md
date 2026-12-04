@@ -1,3 +1,3 @@
-# Ensamble – V3.0
+# Ensamble
 
-Documentación del ensamble mecánico correspondiente a la tercera versión del diseño mecánico del proyecto SELECTA.
+Ensamble completo exportado a STL, con componentes en sus posiciones originales. No es un modelo paramétrico editable.

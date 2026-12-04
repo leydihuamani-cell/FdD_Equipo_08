@@ -1,5 +1,5 @@
-# Modelo integrado – V3.0
+# Modelo integrado V3.0
 
-## Enlace del ensamble en Onshape
+Enlace nativo de Onshape: pendiente de incorporar por el equipo.
 
-Pendiente de incorporación.
+Archivo: `SELECTA_V3.0_Ensamble.stl`.
