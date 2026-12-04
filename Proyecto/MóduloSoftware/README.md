@@ -1,69 +1,106 @@
-# Módulo Software – SELECTA
+# SELECTA · Módulo Software
 
-Equipo 08 | Fundamentos de Diseño | Universidad Peruana Cayetano Heredia
+**Equipo 08 | Fundamentos de Diseño | Universidad Peruana Cayetano Heredia**
 
-El software integra la recepción de video, el reconocimiento de materiales, la comunicación con el microcontrolador y una interfaz web de monitoreo. Esta documentación corresponde al paquete de software integrado recuperado por el equipo; no acredita por sí sola la validación física de todas las funciones.
+Sistema de reconocimiento y clasificación de residuos con visión artificial, ESP32 y una aplicación web de monitoreo. *Separa hoy, transforma el mañana.*
 
-## Versiones
+## Estructura del proyecto
 
-| Versión | Programa principal | Interfaz de usuario |
-|---|---|---|
-| V1.0 | [Captura y transmisión](./Programa_principal%20V1.0.md) | [Página de la cámara](./URL%20APP%20WEB%20V1.0.md) |
-| V2.0 | [Control electrónico](./Programa_principal%20V2.0.md) | [Control local y LCD](./URL%20APP%20WEB%20V2.0.md) |
-| V3.0 | [Reconocimiento e integración](./Programa_principal%20V3.0.md) | [Interfaz de escritorio](./URL%20APP%20WEB%20V3.0.md) |
-| VFINAL | [Software integrado](./Programa_principal%20VFINAL.md) | [Aplicación web](./URL%20APP%20WEB%20VFINAL.md) |
+```text
+MóduloSoftware/
+├── Source code/
+│   ├── deteccionMateriales/
+│   │   ├── interfazMateriales.py        # Interfaz principal y reconocimiento YOLO
+│   │   ├── controlESP32.py             # Comunicación y control por WiFi
+│   │   ├── fuenteVideo.py              # Recepción de video
+│   │   ├── selecta_web.py              # Puente HTTP local
+│   │   ├── best_materiales.pt          # Modelo de reconocimiento
+│   │   ├── best_v2.pt                  # Modelo alternativo
+│   │   ├── configuracion.json          # Parámetros de funcionamiento
+│   │   ├── requirements.txt            # Dependencias
+│   │   ├── esp32/                      # Firmware de clasificación
+│   │   └── esp32cam_envioIP/            # Firmware de cámara
+│   └── web/                            # Aplicación web React + TypeScript
+├── Evidencias de pruebas/
+│   └── clasificados.csv                # Registros de reconocimiento
+└── README.md                           # Guía de integración
+```
 
-Las versiones V1.0 a V3.0 se organizan por etapas de integración a partir del código disponible; VFINAL conserva los programas completos.
+## 1. Instalación de dependencias
 
-## Arquitectura
+En una computadora con Python y Node.js, desde la raíz del repositorio:
+
+```bash
+cd "Proyecto/MóduloSoftware/Source code/deteccionMateriales"
+python -m pip install -r requirements.txt
+```
+
+Consulta la [guía de instalación](./Source%20code/deteccionMateriales/INSTALACION.md) para los requisitos específicos.
+
+## 2. Modelos de inteligencia artificial
+
+El reconocimiento se ejecuta en la computadora mediante YOLO y OpenCV. Los modelos `best_materiales.pt` y `best_v2.pt` se conservan en la carpeta de detección y se seleccionan desde la interfaz. Se reconocen papel, plástico y metal. No se dispone de las métricas originales de entrenamiento en el paquete recuperado.
+
+## 3. Ejecutar el reconocimiento
+
+Desde la carpeta `deteccionMateriales`:
+
+```bash
+python interfazMateriales.py
+```
+
+Seleccionar el modelo, conectar la cámara y el ESP32 principal desde la interfaz. La cámara también admite pruebas mediante cámara USB, imagen o video según el programa.
+
+## 4. Configuración de los ESP32
+
+- [ESP32-CAM](./Source%20code/deteccionMateriales/esp32cam_envioIP/esp32cam_envioIP.ino): captura y transmisión de imágenes por WiFi.
+- [ESP32 principal](./Source%20code/deteccionMateriales/esp32/clasificadorESP32/clasificadorESP32.ino): recepción de resultados, lógica de sensores, accionamiento de tres servomotores y pantalla LCD.
+
+La computadora y ambos dispositivos deben estar en la misma red local. Si se requiere reprogramar, configurar las credenciales WiFi localmente y comprobar los pines y conexiones antes de cargar el firmware. No publicar contraseñas.
+
+## 5. Ejecutar la aplicación web
+
+En una segunda terminal, desde la raíz del repositorio:
+
+```bash
+cd "Proyecto/MóduloSoftware/Source code/web"
+npm install
+npm run build
+npm run dev
+```
+
+Abrir la dirección que indique Vite en el navegador. En Ajustes se puede seleccionar el modo demostración o hardware real. El modo demostración usa datos simulados; el modo hardware requiere el programa Python activo. La aplicación es de solo lectura y no controla los actuadores.
+
+No se incluye un enlace público permanente: el acceso local depende de que los servicios estén encendidos y conectados. Consulta el [código de la aplicación](./Source%20code/web/).
+
+## 6. Flujo de datos
 
 ```mermaid
 flowchart TD
-    A[ESP32-CAM] -->|WiFi / MJPEG| B[Python + YOLO + Tkinter]
-    B -->|WiFi / TCP 3333| C[ESP32 principal]
+    A[ESP32-CAM] -->|WiFi / MJPEG| B[Python + OpenCV + YOLO]
+    B -->|TCP 3333| C[ESP32 principal]
     D[IR, inductivo y capacitivos] --> C
     C -->|PWM| E[Servomotores]
-    C -->|I2C| F[Pantalla LCD]
-    C -->|Mensajes de decisión| B
+    C -->|I2C| F[LCD]
+    C -->|Decisiones de clasificación| B
     B --> G[Puente HTTP local]
-    G -->|Proxy Vite| H[Aplicación web React]
+    G --> H[Aplicación web SELECTA]
 ```
 
-El reconocimiento se ejecuta en la computadora y no en la ESP32-CAM. El firmware contempla el uso de sensores como respaldo de la clasificación visual. La aplicación web es de solo lectura y no controla actuadores. El modo demostración utiliza datos simulados separados de los eventos reales.
+## 7. Comunicación y servicios
 
-## Estado y limitaciones
+| Sistema | Comunicación | Función |
+|---|---|---|
+| Cámara | HTTP / MJPEG, puerto 81 para stream | Video del residuo |
+| ESP32 principal | TCP, puerto 3333 | Resultados y control |
+| Puente Python | HTTP local, puerto 8765 | Eventos de clasificación |
+| Aplicación web | React + Vite | Monitoreo de solo lectura |
 
-| Función | Estado según el código recuperado |
-|---|---|
-| Reconocimiento de papel, plástico y metal | Dos modelos YOLO incluidos; selección desde la interfaz. |
-| Clasificación y categoría no reconocida | Lógica de decisiones y control de tres servomotores. |
-| Registro de eventos | El puente registra mensajes PASO; no confirma el depósito físico. |
-| Nivel de llenado | Sin telemetría real de los cuatro ultrasónicos en este paquete. |
-| Humo/gas | Sin telemetría real en este paquete. |
-| Pesaje | Sin datos operativos en este paquete. |
-| App web | Monitoreo local y demostración; no se dispone de URL pública confirmada. |
+## 8. Evidencias y alcance
 
-La presencia de código no certifica las conexiones físicas ni el funcionamiento de los componentes. No se han cambiado los pines ni la lógica de control. Antes de reprogramar, comprobar el cableado real y la configuración de WiFi. Las credenciales locales no se publican.
+- [Registro de clasificación (CSV)](./Evidencias%20de%20pruebas/clasificados.csv): fecha, material, confianza y fuente de reconocimiento. No equivale a una medición de precisión global ni confirma el depósito físico del residuo.
+- El código disponible no transmite lecturas reales de llenado, humo ni pesaje a la aplicación. El pesaje queda como mejora pendiente.
+- La validación del hardware y la compilación en el equipo del usuario deben realizarse por separado.
 
-## Código y ejecución
-
-- [Guía rápida](#puesta-en-marcha)
-- [Reconocimiento de materiales](./Source%20code/deteccionMateriales/README.md)
-- [Instalación de Python](./Source%20code/deteccionMateriales/INSTALACION.md)
-- [Aplicación web](./Source%20code/web/README.md)
-
-Los archivos de Firebase incluidos en el código son referencias de una alternativa de integración; el modo hardware actual utiliza el puente HTTP local. El archivo `Source code/main.ino` de la plantilla, si todavía existe, corresponde a un ejemplo ajeno a SELECTA y no debe cargarse en el prototipo.
-
-
-## Puesta en marcha
-
-SELECTA — integración local
-
-1. Conserva los ESP32 ya programados con el hotspot actual. No vuelvas a cargar los .ino por ahora. Los .ino incluidos tienen marcadores TU_WIFI_ACTUAL y TU_CONTRASENA_ACTUAL, porque no se pudo recuperar la contraseña nueva. Si necesitas reprogramarlos, completa ambos campos localmente antes de subirlos.
-2. Conecta la laptop y los dos ESP32 al mismo hotspot de 2,4 GHz. IP recuperadas: cámara 172.23.186.56 (http://172.23.186.56:81/stream), ESP32 principal 172.23.186.166 (TCP 3333). Si DHCP cambia las IP, actualiza las direcciones en la ventana Python.
-3. En la carpeta deteccionMateriales, con tu entorno Python habitual, ejecuta python interfazMateriales.py. Si faltan dependencias usa el entorno que ya funcionaba o python -m pip install -r requirements.txt. Selecciona el modelo que ya utilizabas y conecta cámara y ESP32 como antes. Cierra la versión anterior para evitar dos conexiones al hardware.
-4. En otra terminal de VS Code, en la carpeta web, ejecuta npm.cmd install, después npm.cmd run build y npm.cmd run dev. Abre la dirección Local que muestre Vite. En Ajustes selecciona Hardware real.
-5. En Ajustes > Conecta con SELECTA se genera el QR local automáticamente cuando la IP de red se identifica. Si no aparece, copia la dirección Network de Vite a web/.env en VITE_PUBLIC_URL y reinicia Vite. El celular debe estar en la misma red y el firewall debe permitir la conexión de Vite solo en esa red de confianza. Este QR no es público.
-6. El puente HTTP local escucha únicamente en 127.0.0.1:8765 y Vite lo consulta sin abrir una segunda conexión al ESP32. Se registran mensajes PASO reales (decisión de clasificación, no prueba de almacenamiento). Los registros del puente duran la sesión Python. No usa Firebase para el modo hardware actual.
-7. El firmware recibido no tiene cuatro lecturas ultrasónicas: en hardware real aparecen sin datos. El humo y pesaje están en próximas actualizaciones. No se modificaron pines ni rutinas de actuadores. No se da por confirmado el depósito físico del residuo.
-8. Verificación realizada: sintaxis Python, transpilación sintáctica TypeScript y prueba del endpoint con eventos de prueba. No se pudo instalar dependencias npm en el entorno de revisión, por lo que falta verificar npm run build en tu PC; tampoco se probó el hardware físicamente.
+---
+**SELECTA — Equipo 08**
