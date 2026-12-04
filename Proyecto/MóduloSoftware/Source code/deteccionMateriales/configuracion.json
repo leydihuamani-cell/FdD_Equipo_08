@@ -1,0 +1,36 @@
+{
+  "confianza": 0.71,
+  "esp32": "172.23.186.166",
+  "tiempo_minimo": 2.0,
+  "cuadros_confirmar": 3,
+  "esperar_vacio": true,
+  "validez_camara": 3000,
+  "espera_sensores": 5000,
+  "confirmacion_sensores": 150,
+  "compuertas": [
+    {
+      "reposo": 0,
+      "activo": 45,
+      "retardo_camara": 2000,
+      "retardo_sensor": 5000,
+      "abierta": 2000,
+      "material": "metal"
+    },
+    {
+      "reposo": 0,
+      "activo": 45,
+      "retardo_camara": 5000,
+      "retardo_sensor": 5000,
+      "abierta": 2000,
+      "material": "paper"
+    },
+    {
+      "reposo": 0,
+      "activo": 45,
+      "retardo_camara": 0,
+      "retardo_sensor": 5000,
+      "abierta": 20000,
+      "material": "plastic"
+    }
+  ]
+}

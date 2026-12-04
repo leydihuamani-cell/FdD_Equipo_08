@@ -1,7 +1,7 @@
 # Interfaz de usuario – V1.0
 
-Documentación de la interfaz de usuario correspondiente a la primera versión del proyecto SELECTA.
+## Registro histórico
 
-## Enlace de la aplicación
+No se dispone de una URL o archivo de aplicación verificable correspondiente a esta versión en los archivos recuperados. No se declara una aplicación histórica sin evidencia.
 
-Pendiente de incorporación.
+Consultar la [interfaz web recuperada de VFINAL](./URL%20MIT%20APP%20VFINAL.md).

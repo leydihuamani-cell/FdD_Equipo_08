@@ -1,0 +1,14 @@
+{
+  "rules": {
+    "selecta": { "v1": {
+      ".read": "auth != null",
+      "device": { ".write": "auth.token.device === true" },
+      "bins":   { ".write": "auth.token.device === true" },
+      "gas":    { ".write": "auth.token.device === true" },
+      "process":{ ".write": "auth.token.device === true" },
+      "events": { "$id": { ".write": "auth.token.device === true && !data.exists()" } },
+      "history":{ ".write": "auth.token.device === true" },
+      "config": { ".write": "auth.token.admin === true" }
+    } }
+  }
+}

@@ -1,0 +1,15 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html,body,#root{height:100%} body{font-family:Outfit,system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+.card{@apply rounded-3xl bg-white dark:bg-slate-800/80 shadow-lg shadow-emerald-900/5 border border-emerald-100 dark:border-slate-700 p-4}
+.btn{@apply rounded-2xl px-3 py-2 text-sm font-semibold transition active:scale-95 bg-emerald-600 text-white disabled:opacity-40}
+.btn2{@apply rounded-2xl px-3 py-2 text-sm font-semibold transition active:scale-95 bg-emerald-50 text-emerald-800 dark:bg-slate-700 dark:text-emerald-200}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.1)}100%{transform:scale(1)}}
+@keyframes grow{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes rise{from{transform:translateY(0) rotate(0);opacity:1}to{transform:translateY(-70vh) rotate(360deg);opacity:0}}
+@keyframes fadeup{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes blink{50%{opacity:.35}} @keyframes belt{to{background-position:24px 0}} @keyframes slide{from{left:0}to{left:calc(100% - 28px)}}
+.wave{animation:wave 3s linear infinite} .fadeup{animation:fadeup .5s both} .blink{animation:blink 1s infinite}
+.pulse-red{animation:blink .8s infinite; box-shadow:0 0 0 3px rgb(239 68 68 / .5)}
+.belt{background:repeating-linear-gradient(90deg,#334155 0 12px,#475569 12px 24px);animation:belt .6s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}

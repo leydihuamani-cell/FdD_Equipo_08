@@ -1,0 +1,3 @@
+{ "name": "SELECTA – Gestión Inteligente de Residuos", "short_name": "SELECTA", "lang": "es", "start_url": "/", "display": "standalone",
+  "background_color": "#ecfdf5", "theme_color": "#047857",
+  "icons": [ { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" } ] }
