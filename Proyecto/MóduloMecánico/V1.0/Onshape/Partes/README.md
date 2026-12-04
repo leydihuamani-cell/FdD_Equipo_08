@@ -1,3 +1,3 @@
-# Partes – V1.0
+# Partes
 
-Documentación de las piezas individuales correspondientes a la primera versión del diseño mecánico de SELECTA.
+Piezas exportadas por definición CAD, inventario y enlaces pendientes.

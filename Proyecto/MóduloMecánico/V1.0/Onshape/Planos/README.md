@@ -1,3 +1,3 @@
-# Planos – V1.0
+# Planos
 
-Planos técnicos correspondientes a la primera versión del diseño mecánico de SELECTA.
+Láminas dimensionales de referencia, sin tolerancias ni cotas completas.

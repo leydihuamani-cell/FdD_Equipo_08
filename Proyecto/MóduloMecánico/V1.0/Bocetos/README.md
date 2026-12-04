@@ -1,3 +1,3 @@
-# Bocetos – V1.0
+# Bocetos V1.0
 
-Bocetos correspondientes a la primera versión del diseño mecánico del proyecto SELECTA.
+Recreación digital con apariencia de dibujo a mano basada en las vistas del STEP de SELECTA V1.0. Incluye vista interior, frontal e isométrica. Croquis referencial, no plano de fabricación.
