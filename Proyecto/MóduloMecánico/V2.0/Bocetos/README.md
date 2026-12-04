@@ -1,3 +1,3 @@
-# Bocetos – V2.0
+# Bocetos
 
-Bocetos correspondientes a la segunda versión del diseño mecánico del proyecto SELECTA.
+Boceto digital con apariencia de croquis a partir de la geometría STEP. Las vistas no son dibujos manuales originales.

@@ -1,3 +1,3 @@
-# Partes – V2.0
+# Partes
 
-Documentación de las piezas individuales correspondientes a la segunda versión del diseño mecánico del proyecto SELECTA.
+STL por definición de pieza, incluyendo componentes comerciales. Los nombres genéricos se distinguen por código.
