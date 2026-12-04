@@ -1,0 +1,39 @@
+﻿Código;Nombre STEP;Subconjunto;Cantidad;X mm;Y mm;Z mm;STL
+SEL-V1-01;base;Carcasa y contenedores;1;600.0;400.0;6.0;SEL-V1-01_base.stl
+SEL-V1-02;panel superior;Carcasa y contenedores;1;600.0;400.0;6.0;SEL-V1-02_panel_superior.stl
+SEL-V1-03;apoyo_tacho;Carcasa y contenedores;4;280.0;30.0;15.0;SEL-V1-03_apoyo_tacho.stl
+SEL-V1-04;panel lateral;Carcasa y contenedores;1;6.0;400.0;488.0;SEL-V1-04_panel_lateral.stl
+SEL-V1-05;panel frontal;Carcasa y contenedores;1;588.0;6.0;488.0;SEL-V1-05_panel_frontal.stl
+SEL-V1-06;panel lateral 2;Carcasa y contenedores;1;6.0;400.0;488.0;SEL-V1-06_panel_lateral_2.stl
+SEL-V1-07;contenedor;Carcasa y contenedores;2;260.0;280.0;200.0;SEL-V1-07_contenedor.stl
+SEL-V1-08;panel posterior;Carcasa y contenedores;1;588.0;6.0;488.0;SEL-V1-08_panel_posterior.stl
+SEL-V1-09;Travesaño del bastidor;cinta-transportadora <1>;2;20.0;10.0;130.0;SEL-V1-09_Travesaño_del_bastidor.stl
+SEL-V1-10;Flat point hex socket set screw M3x0.5 x 4;cinta-transportadora <1>;2;3.0;3.0;4.0;SEL-V1-10_Flat_point_hex_socket_set_screw_M3x0_5_x_4.stl
+SEL-V1-11;Lateral del bastidor;cinta-transportadora <1>;2;40.0;5.0;300.0;SEL-V1-11_Lateral_del_bastidor.stl
+SEL-V1-12;Part 1;cinta-transportadora <1>;1;274.0;120.0;34.0;SEL-V1-12_Part_1.stl
+SEL-V1-13;Part 1;cinta-transportadora <1>;1;6.0;150.0;6.0;SEL-V1-13_Part_1.stl
+SEL-V1-14;Placa de soporte del motor;cinta-transportadora <1>;1;40.0;28.0;60.0;SEL-V1-14_Placa_de_soporte_del_motor.stl
+SEL-V1-15;Motorreductor de referencia;cinta-transportadora <1>;1;37.0;73.0;37.0;SEL-V1-15_Motorreductor_de_referencia.stl
+SEL-V1-16;Rodillo libre;cinta-transportadora <1>;1;130.0;30.0;30.0;SEL-V1-16_Rodillo_libre.stl
+SEL-V1-17;Acople;cinta-transportadora <1>;1;14.0;20.0;14.0;SEL-V1-17_Acople.stl
+SEL-V1-18;Rodillo motriz;cinta-transportadora <1>;1;130.0;30.0;30.0;SEL-V1-18_Rodillo_motriz.stl
+SEL-V1-19;Part 1;selector <1>;1;100.0;100.0;38.0;SEL-V1-19_Part_1.stl
+SEL-V1-20;servo_MG996R;selector <1>;1;53.6;20.0;40.6;SEL-V1-20_servo_MG996R.stl
+SEL-V1-21;Part 1;selector <1>;1;6.0;6.0;7.0;SEL-V1-21_Part_1.stl
+SEL-V1-22;Part 1;selector <1>;1;10.11;6.0;5.0;SEL-V1-22_Part_1.stl
+SEL-V1-23;Part 1;selector <1>;1;27.33;5.0;20.71;SEL-V1-23_Part_1.stl
+SEL-V1-24;soporte-servo;selector <1>;1;60.0;30.0;33.0;SEL-V1-24_soporte-servo.stl
+SEL-V1-25;Part 1;selector <1>;2;130.0;100.0;38.0;SEL-V1-25_Part_1.stl
+SEL-V1-26;Part 1;selector <1>;1;87.16;5.0;30.0;SEL-V1-26_Part_1.stl
+SEL-V1-27;brazo_servo;selector <1>;1;30.0;10.0;3.0;SEL-V1-27_brazo_servo.stl
+SEL-V1-28;brazo_servo;leydi_ensamblaje_pesaje <1>;1;30.0;10.0;3.0;SEL-V1-28_brazo_servo.stl
+SEL-V1-29;eje_comercial;leydi_ensamblaje_pesaje <1>;2;4.0;4.0;27.0;SEL-V1-29_eje_comercial.stl
+SEL-V1-30;Separador_celda;leydi_ensamblaje_pesaje <1>;1;25.0;15.0;5.0;SEL-V1-30_Separador_celda.stl
+SEL-V1-31;soporte-servo;leydi_ensamblaje_pesaje <1>;1;60.0;30.0;33.0;SEL-V1-31_soporte-servo.stl
+SEL-V1-32;Bandeja_Pesaje;leydi_ensamblaje_pesaje <1>;1;120.0;100.0;17.0;SEL-V1-32_Bandeja_Pesaje.stl
+SEL-V1-33;acople;leydi_ensamblaje_pesaje <1>;1;12.0;12.0;3.0;SEL-V1-33_acople.stl
+SEL-V1-34;servo_MG996R;leydi_ensamblaje_pesaje <1>;1;53.6;20.0;40.6;SEL-V1-34_servo_MG996R.stl
+SEL-V1-35;base_inferior_pesaje;leydi_ensamblaje_pesaje <1>;1;200.0;180.0;5.0;SEL-V1-35_base_inferior_pesaje.stl
+SEL-V1-36;Base_Cuna_Provisional;leydi_ensamblaje_pesaje <1>;1;190.0;120.0;23.0;SEL-V1-36_Base_Cuna_Provisional.stl
+SEL-V1-37;Separador_celda;leydi_ensamblaje_pesaje <1>;1;25.0;15.0;5.0;SEL-V1-37_Separador_celda.stl
+SEL-V1-38;celda_refeerencia;leydi_ensamblaje_pesaje <1>;1;80.0;12.7;12.7;SEL-V1-38_celda_refeerencia.stl
