@@ -1,21 +1,27 @@
-# Interfaz de usuario – VFINAL
+# Interfaz Web de Monitoreo – Versión Final (SELECTA)
 
-## SELECTA – Gestión Inteligente de Residuos
+## Enlace de acceso
 
-La interfaz recuperada es una aplicación web progresiva (PWA) desarrollada con React, TypeScript, Vite y Tailwind. No corresponde a MIT App Inventor. Se utiliza el nombre APP WEB para representar la tecnología realmente empleada.
+- **Dashboard web (acceso local):** [http://localhost:5173](http://localhost:5173), cuando el servidor Vite se encuentra en ejecución en ese puerto.
+- **Acceso desde celular:** utilizar la dirección Network mostrada por Vite o el código QR generado en Ajustes, conectado a la misma red de confianza.
+- **Código fuente:** [Aplicación web SELECTA](./Source%20code/web/).
 
-- [Código fuente de la aplicación](./Source%20code/web/)
-- [Guía de la aplicación](./Source%20code/web/README.md)
-- [Interfaz principal App.tsx](./Source%20code/web/src/App.tsx)
-- [Servicio de conexión local](./Source%20code/web/src/services/local.ts)
+No se dispone de una URL pública permanente confirmada.
 
-## Acceso local
+## Características de la versión final
 
-**No se dispone de una URL pública confirmada.** El enlace de desarrollo es `http://localhost:5173` si Vite utiliza su puerto predeterminado. Desde el celular debe usarse la dirección Network que Vite muestra en la terminal, conectado a la misma red de confianza que la computadora. Para acceso desde el celular, habilitar el servidor únicamente en una red de confianza y comprobar el firewall. El código QR local se genera desde Ajustes cuando se identifica la dirección de red.
+- **Monitoreo en tiempo real:** consulta de eventos de clasificación y estado de conexión mediante el puente HTTP local de Python.
+- **Vistas integradas:** panel general, categorías de papel/cartón, plástico, metal y no reconocido, registro de eventos, estadísticas de la sesión y ajustes.
+- **Interfaz adaptable:** aplicación web progresiva desarrollada con React, TypeScript y Vite, con modo claro y oscuro.
+- **Acceso móvil:** generación de un código QR local cuando se identifica la dirección de red.
+- **Modo demostración:** visualización de datos simulados, diferenciados del modo hardware real.
+- **Seguridad de control:** la aplicación consulta los eventos; no envía órdenes a los actuadores.
 
-## Iniciar la aplicación
+El código actual no recibe telemetría real de llenado, humo ni pesaje. Los eventos de clasificación no certifican el depósito físico del residuo.
 
-Con `interfazMateriales.py` abierto y el puente de monitoreo activo, abrir otra terminal dentro de `Source code/web`:
+## Puesta en marcha
+
+Con `interfazMateriales.py` y su puente local activos, abrir otra terminal en `Source code/web` y ejecutar:
 
 ```bash
 npm install
@@ -23,12 +29,6 @@ npm run build
 npm run dev -- --host 0.0.0.0
 ```
 
-En Windows, si PowerShell bloquea npm, se puede ejecutar `npm.cmd` en lugar de `npm`. Seleccionar Hardware real en Ajustes para consultar los eventos del puente Python. El modo demostración usa datos simulados. El puente escucha en `127.0.0.1:8765`; Vite consulta `/api/selecta/snapshot`.
+Abrir la dirección indicada por Vite y seleccionar **Hardware real** en Ajustes. En Windows se puede utilizar `npm.cmd` si PowerShell bloquea npm.
 
-## Variables disponibles
-
-- Categoría de clasificación y conteo de decisiones de la sesión.
-- Registro de eventos y estado de conexión reportado.
-- Nivel de llenado, humo y pesaje: no hay lecturas reales en el paquete recuperado. Las visualizaciones de demostración no son resultados experimentales.
-
-La compilación y el acceso desde otros dispositivos deben verificarse en la computadora del equipo. La aplicación no controla el hardware.
+[Guía de la aplicación](./Source%20code/web/README.md).

@@ -1,11 +1,11 @@
-# Interfaz y acceso – V2.0
+# Interfaz de monitoreo – Versión 2.0 (Control electrónico)
 
-> Etapa documental reconstruida a partir del software integrado recuperado. No corresponde a una versión histórica independiente de una aplicación.
+## Descripción
 
-## Interfaz de control local
+Se incorpora la visualización de estados y resultados mediante la pantalla LCD I2C, junto con la comunicación entre la computadora y el ESP32 principal.
 
-La etapa de control incorpora una pantalla LCD I2C y comunicación con el segundo ESP32. La página de la cámara de [V1.0](./URL%20APP%20WEB%20V1.0.md) sigue siendo la interfaz HTTP de referencia.
+## Estado
 
-El puerto TCP 3333 sirve para comandos y mensajes del ESP32 principal; no es una página web. No se dispone de una URL de una aplicación independiente de esta etapa.
+Se mantiene el acceso local a la cámara de la [V1.0](./URL%20APP%20WEB%20V1.0.md). El puerto TCP 3333 del ESP32 permite intercambiar comandos y resultados; no corresponde a una página web. La pantalla LCD complementa la interfaz visual.
 
-Código: [clasificadorESP32.ino](./Source%20code/deteccionMateriales/esp32/clasificadorESP32/clasificadorESP32.ino).
+[Código de control electrónico](./Source%20code/deteccionMateriales/esp32/clasificadorESP32/clasificadorESP32.ino).

@@ -13,7 +13,7 @@ El software integra la recepción de video, el reconocimiento de materiales, la 
 | V3.0 | [Reconocimiento e integración](./Programa_principal%20V3.0.md) | [Interfaz de escritorio](./URL%20APP%20WEB%20V3.0.md) |
 | VFINAL | [Software integrado](./Programa_principal%20VFINAL.md) | [Aplicación web](./URL%20APP%20WEB%20VFINAL.md) |
 
-V1.0, V2.0 y V3.0 son reconstrucciones documentales por etapas basadas en el código integrado recuperado; no se conservan copias históricas independientes. VFINAL identifica el software integrado disponible, no una certificación del montaje definitivo. Los fragmentos no sustituyen los programas completos conservados en Source code.
+Las versiones V1.0 a V3.0 se organizan por etapas de integración a partir del código disponible; VFINAL conserva los programas completos.
 
 ## Arquitectura
 

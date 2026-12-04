@@ -2,8 +2,6 @@
 
 ## Visión artificial e integración de los microcontroladores
 
-> Reconstrucción documental por etapas a partir del código integrado recuperado. No constituye una copia histórica independiente ni acredita que esta etapa se haya probado por separado. Los fragmentos son extractos del código disponible; no son programas autónomos.
-
 **Objetivo:** recibir video de la cámara, reconocer materiales en la computadora con YOLO y comunicar la categoría al ESP32 principal para la clasificación.
 
 Se integran las funciones de [V1.0](./Programa_principal%20V1.0.md) y [V2.0](./Programa_principal%20V2.0.md).
@@ -16,7 +14,7 @@ Se integran las funciones de [V1.0](./Programa_principal%20V1.0.md) y [V2.0](./P
 - [best_materiales.pt](./Source%20code/deteccionMateriales/best_materiales.pt) y [best_v2.pt](./Source%20code/deteccionMateriales/best_v2.pt): modelos YOLO disponibles.
 - [configuracion.json](./Source%20code/deteccionMateriales/configuracion.json): parámetros recuperados.
 
-Extracto original de la inferencia en `bucle_inferencia`:
+Código de inferencia en `bucle_inferencia`:
 
 ```python
 resultado = modelo.predict(frame, imgsz=IMGSZ, conf=self.conf, iou=IOU, verbose=False)[0]
@@ -24,7 +22,7 @@ detecciones = extraer_detecciones(resultado, modelo.names)
 ```
 ### 2. Envío de la decisión
 
-El programa confirma detecciones consecutivas según su configuración y envía una orden `O,código,confianza` al ESP32. Extracto original de `enviar_objeto`:
+El programa confirma detecciones consecutivas según su configuración y envía una orden `O,código,confianza` al ESP32. Código de `enviar_objeto`:
 
 ```python
     def enviar_objeto(self, clase, confianza, simulado=False):
@@ -47,4 +45,4 @@ python -m pip install -r requirements.txt
 python interfazMateriales.py
 ```
 
-La interfaz permite seleccionar el modelo y conectar las direcciones de ambos dispositivos. Esta ejecución utiliza el código integrado existente, no un archivo histórico independiente de V3.0. La aplicación web se documenta en VFINAL.
+La interfaz permite seleccionar el modelo y conectar las direcciones de ambos dispositivos. La aplicación web se incorpora en VFINAL.

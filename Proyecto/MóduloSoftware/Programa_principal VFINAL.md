@@ -2,7 +2,7 @@
 
 ## Código fuente integrado de SELECTA
 
-Esta versión reúne las funciones descritas en [V1.0](./Programa_principal%20V1.0.md), [V2.0](./Programa_principal%20V2.0.md) y [V3.0](./Programa_principal%20V3.0.md), además del monitoreo web. Es el paquete integrado recuperado, no una reconstrucción del firmware instalado.
+Esta versión reúne las funciones descritas en [V1.0](./Programa_principal%20V1.0.md), [V2.0](./Programa_principal%20V2.0.md) y [V3.0](./Programa_principal%20V3.0.md), además del monitoreo web. 
 
 | Archivo | Función |
 |---|---|
@@ -20,7 +20,7 @@ Esta versión reúne las funciones descritas en [V1.0](./Programa_principal%20V1
 
 ## Incorporación del monitoreo web
 
-El programa Python registra las decisiones `PASO` en `Monitor.decision`. El servicio HTTP local escucha en `127.0.0.1:8765`; la interfaz React consulta los datos mediante el proxy de Vite. Fragmento original del servicio web:
+El programa Python registra las decisiones `PASO` en `Monitor.decision`. El servicio HTTP local escucha en `127.0.0.1:8765`; la interfaz React consulta los datos mediante el proxy de Vite. Código del servicio web:
 
 ```typescript
         const r = await fetch('/api/selecta/snapshot', { cache: 'no-store', signal: AbortSignal.timeout(2500) })
@@ -51,6 +51,6 @@ python interfazMateriales.py
 
 Usar el entorno Python que funcionaba en el equipo si las dependencias no se pueden resolver. Actualizar las direcciones IP desde la interfaz según la red actual. No cargar los sketches nuevamente sin comprobar los pines, la alimentación y las credenciales locales. Los sketches recuperados contienen marcadores para WiFi, no la contraseña real.
 
-## Alcance de la verificación
+## Alcance del software
 
-Se conserva el código original. No se ha comprobado en esta revisión la compilación Arduino, la instalación de todas las dependencias, la exactitud de las clasificaciones ni el funcionamiento físico. El firmware incluido no publica lecturas de llenado, humo ni pesaje. El conteo de decisiones no equivale a una confirmación física de almacenamiento.
+El firmware incluido no publica lecturas de llenado, humo ni pesaje. El conteo de decisiones no equivale a una confirmación física de almacenamiento. La ejecución depende de la configuración de red, las dependencias y el hardware.

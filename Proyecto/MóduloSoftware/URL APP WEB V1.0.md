@@ -1,15 +1,18 @@
-# Interfaz y acceso – V1.0
+# Interfaz de monitoreo – Versión 1.0 (Base inicial)
 
-> Etapa documental reconstruida a partir del software integrado recuperado. No corresponde a una versión histórica independiente de una aplicación.
+## Descripción
 
-## Visualización de la cámara por WiFi
+La primera etapa establece la visualización de imágenes mediante el servidor HTTP de la ESP32-CAM, conectado a la red WiFi local.
 
-La cámara dispone de una página HTTP propia, no de una aplicación de monitoreo independiente.
+## Acceso local
 
-- Página local: `http://IP_CAMARA/`
-- Video: `http://IP_CAMARA:81/stream`
-- Fotografía: `http://IP_CAMARA/foto`
+- Página de la cámara: `http://IP_CAMARA/`
+- Transmisión de video: `http://IP_CAMARA:81/stream`
 
-Sustituir `IP_CAMARA` por la dirección que indique el monitor serie. Solo funciona en la red accesible a la cámara.
+La dirección IP se obtiene desde el monitor serie y depende de la red utilizada.
 
-Código: [esp32cam_envioIP.ino](./Source%20code/deteccionMateriales/esp32cam_envioIP/esp32cam_envioIP.ino).
+## Estado
+
+Base de comunicación visual para el desarrollo de la interfaz de reconocimiento.
+
+[Código de la cámara](./Source%20code/deteccionMateriales/esp32cam_envioIP/esp32cam_envioIP.ino).

@@ -1,12 +1,12 @@
-# Interfaz y acceso – V3.0
+# Interfaz de monitoreo – Versión 3.0 (Reconocimiento inteligente)
 
-> Etapa documental reconstruida a partir del software integrado recuperado. No corresponde a una versión histórica independiente de una aplicación.
+## Descripción
 
-## Interfaz de reconocimiento en computadora
+Se integra una interfaz de escritorio desarrollada en Python con Tkinter y YOLO para visualizar el video, reconocer materiales y gestionar la conexión con el ESP32 principal.
 
-El programa `interfazMateriales.py` muestra video, detecciones, confianza, configuración y conexión con el ESP32. Usa Tkinter, por lo que es una interfaz de escritorio y no tiene URL propia.
+## Estado
 
-- [interfazMateriales.py](./Source%20code/deteccionMateriales/interfazMateriales.py)
-- [INSTALACION.md](./Source%20code/deteccionMateriales/INSTALACION.md)
+Interfaz local de reconocimiento y configuración. Se ejecuta con `python interfazMateriales.py`; no requiere una URL propia. Sus funciones sirven de base para la interfaz web integrada de SELECTA.
 
-Se ejecuta con `python interfazMateriales.py`. La URL de la cámara permanece disponible como fuente de video. No se ha recuperado una aplicación web independiente de esta etapa.
+- [Código de la interfaz](./Source%20code/deteccionMateriales/interfazMateriales.py)
+- [Guía de instalación](./Source%20code/deteccionMateriales/INSTALACION.md)

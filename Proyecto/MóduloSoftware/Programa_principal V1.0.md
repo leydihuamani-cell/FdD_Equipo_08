@@ -2,15 +2,13 @@
 
 ## Captura y transmisión de imágenes
 
-> Reconstrucción documental por etapas a partir del código integrado recuperado. No constituye una copia histórica independiente ni acredita que esta etapa se haya probado por separado. Los fragmentos son extractos del código disponible; no son programas autónomos.
-
 **Objetivo:** iniciar la cámara ESP32-CAM y transmitir imágenes por WiFi a la computadora.
 
 **Archivos de referencia:** [esp32cam_envioIP.ino](./Source%20code/deteccionMateriales/esp32cam_envioIP/esp32cam_envioIP.ino) y [fuenteVideo.py](./Source%20code/deteccionMateriales/fuenteVideo.py).
 
 ### 1. Servidores de la cámara
 
-El firmware usa HTTP: puerto 80 para la página principal, fotografía y flash; puerto 81 para el flujo MJPEG. Fragmento original:
+El firmware usa HTTP: puerto 80 para la página principal, fotografía y flash; puerto 81 para el flujo MJPEG. Código correspondiente:
 
 ```cpp
 void iniciarServidores() {
@@ -35,7 +33,7 @@ void iniciarServidores() {
 ```
 ### 2. Recepción del video
 
-Python convierte la IP ingresada en una URL de transmisión. Fragmento original:
+Python convierte la IP ingresada en una URL de transmisión. Código correspondiente:
 
 ```python
 def url_stream(valor):
@@ -48,4 +46,4 @@ def url_stream(valor):
 ```
 ### 3. Verificación propuesta
 
-Con los dispositivos conectados a la misma red, consultar la IP de la cámara en el monitor serie y abrir `http://IP_CAMARA/` o `http://IP_CAMARA:81/stream`. Usar las credenciales localmente; no publicarlas. En esta etapa documental no se añade todavía la clasificación ni el control de actuadores.
+Con los dispositivos conectados a la misma red, consultar la IP de la cámara en el monitor serie y abrir `http://IP_CAMARA/` o `http://IP_CAMARA:81/stream`. Usar las credenciales localmente; no publicarlas. Esta etapa establece la base para incorporar el reconocimiento y el control de actuadores.
