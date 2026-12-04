@@ -2,7 +2,7 @@
 
 **Equipo 08 | Fundamentos de Diseño | Universidad Peruana Cayetano Heredia**
 
-Sistema de reconocimiento y clasificación de residuos con visión artificial, ESP32 y una aplicación web de monitoreo. *Separa hoy, transforma el mañana.*
+Sistema de reconocimiento y clasificación de residuos con visión artificial, ESP32 y una aplicación web de monitoreo. 
 
 ## Estructura del proyecto
 
