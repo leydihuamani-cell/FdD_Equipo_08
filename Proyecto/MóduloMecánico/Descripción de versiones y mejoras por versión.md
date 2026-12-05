@@ -75,8 +75,3 @@ El modelo tridimensional de esta versión se elaboró a partir de la configuraci
 
 La evolución del módulo mecánico de SELECTA permitió desarrollar, integrar y optimizar los mecanismos de transporte y clasificación de residuos sólidos, considerando la funcionalidad, la distribución de los componentes y las condiciones de fabricación del prototipo.
 
----
-**Fundamentos de Diseño – Equipo 08**
-
-**SELECTA – Separa hoy, transforma el mañana.**
-EOF
