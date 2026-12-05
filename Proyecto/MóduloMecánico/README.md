@@ -24,7 +24,6 @@ En esta sección se presenta la evolución del diseño mecánico del prototipo S
 - Mecanismos de ingreso y clasificación.
 - Contenedores de residuos.
 - Soportes de sensores y actuadores.
-- Módulo de pesaje propuesto.
 
 ## Herramientas y formatos
 
