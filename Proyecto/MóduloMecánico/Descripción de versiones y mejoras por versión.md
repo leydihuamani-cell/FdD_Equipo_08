@@ -1,4 +1,3 @@
-cat > "Proyecto/MóduloMecánico/Descripción de versiones y mejoras por versión.md" <<'EOF'
 # Evolución del módulo mecánico – SELECTA
 
 ## Introducción
