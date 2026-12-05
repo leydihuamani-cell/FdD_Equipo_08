@@ -63,7 +63,7 @@ Referencias
 
 ## 📸 Fotografía del Equipo  
 <p align="center">
-<img width="1408" height="768" alt="imagen_alumnos_IA" src="https://github.com/leydihuamani-cell/FdD_Equipo_08/blob/1c853f424200f1da994c5930790ee5cbcdc30b19/Recursos/Im%C3%A1genes/fotogrupal.png" />
+<img width="1408" height="768" alt="imagen_alumnos_IA" src="https://github.com/leydihuamani-cell/FdD_Equipo_08/blob/c5b72b8ea297906828a275b34781c7bb2334c2e0/Recursos/Im%C3%A1genes/foto%20grupal.png" />
   <em>Figura 1. Fotografía del equipo 8</em>
 </p>
 ---
