@@ -1,3 +1,3 @@
-# Partes – VFINAL
+# Partes VFINAL
 
-Documentación de las piezas individuales correspondientes a la versión final del diseño mecánico del proyecto SELECTA.
+STL individuales de geometría reconstruida, en milímetros, e inventario con cantidades. Todas las dimensiones internas y espesores son estimados y requieren medición física. Los componentes comerciales son simplificaciones.

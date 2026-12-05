@@ -1,0 +1,29 @@
+﻿Codigo,Pieza,Cantidad,Largo_X_mm,Ancho_Y_mm,Altura_Z_mm,Material_referencial,Estado_medidas,Observacion,Archivo_STL
+SEL-VF-001,Base_inferior,1,1075.0,470.0,15.0,MDF/madera (referencia visual),Parcialmente confirmado,Largo y ancho exteriores confirmados; espesor estimado.,SEL-VF-001_Base_inferior.stl
+SEL-VF-002,Cubierta_superior,1,1075.0,470.0,6.0,MDF/madera (referencia visual),Parcialmente confirmado,Largo y ancho exteriores confirmados; espesor estimado.,SEL-VF-002_Cubierta_superior.stl
+SEL-VF-003,Panel_posterior,1,1057.0,6.0,429.0,MDF/madera (referencia visual),Estimado,Dimensiones derivadas de la envolvente y espesores estimados.,SEL-VF-003_Panel_posterior.stl
+SEL-VF-004,Panel_lateral_ciego,1,9.0,464.0,429.0,MDF/madera (referencia visual),Estimado,,SEL-VF-004_Panel_lateral_ciego.stl
+SEL-VF-005,Panel_lateral_ingreso,1,9.0,464.0,429.0,MDF/madera (referencia visual),Estimado,"Abertura estimada 110 x 100; posicion y=210, z=280 desde canto inferior del panel. Lado izquierdo segun equipo, derecho en vista fotografica frontal.",SEL-VF-005_Panel_lateral_ingreso.stl
+SEL-VF-006,Liston_vertical_ingreso,2,26.0,22.0,429.0,Madera,Estimado,,SEL-VF-006_Liston_vertical_ingreso.stl
+SEL-VF-007,Panel_soporte_con_salidas,1,810.0,6.0,207.0,MDF/madera (referencia visual),Estimado,Tres aberturas estimadas de 160 x 185; separacion 15; primera a 130 del canto izquierdo.,SEL-VF-007_Panel_soporte_con_salidas.stl
+SEL-VF-008,Plataforma_cinta,1,810.0,220.0,6.0,MDF/madera (referencia visual),Estimado,,SEL-VF-008_Plataforma_cinta.stl
+SEL-VF-009,Costado_soporte_cinta,2,6.0,214.0,207.0,MDF/madera (referencia visual),Estimado,,SEL-VF-009_Costado_soporte_cinta.stl
+SEL-VF-010,Panel_trasero_soporte,1,798.0,6.0,207.0,MDF/madera (referencia visual),Estimado,,SEL-VF-010_Panel_trasero_soporte.stl
+SEL-VF-011,Contenedor_general,1,145.0,190.0,175.0,MDF/madera (referencia visual),Estimado,"Abierto arriba, espesor supuesto 5.",SEL-VF-011_Contenedor_general.stl
+SEL-VF-012,Contenedor_clasificado,3,150.0,190.0,175.0,MDF/madera (referencia visual),Estimado,"Plastico rojo, papel azul, metal amarillo. Espesor supuesto 3.",SEL-VF-012_Contenedor_clasificado.stl
+SEL-VF-013,Banda_transportadora,1,797.0,145.0,40.0,Banda flexible (material no verificado),Estimado,"Longitud exterior 797, ancho 145, espesor supuesto 2; perfil simplificado.",SEL-VF-013_Banda_transportadora.stl
+SEL-VF-014,Rodillo,2,36.0,145.0,36.0,Rodillo (material no verificado),Estimado,"Diametro 36, longitud 145, estimados.",SEL-VF-014_Rodillo.stl
+SEL-VF-015,Eje_rodillo,2,8.0,170.0,8.0,Metal (referencial),Estimado,Diametro 8 y longitud 170 estimados.,SEL-VF-015_Eje_rodillo.stl
+SEL-VF-016,Larguero_cinta,2,757.0,6.0,18.0,MDF/madera (referencia visual),Estimado,,SEL-VF-016_Larguero_cinta.stl
+SEL-VF-017,Soporte_extremo_rodillo,4,68.0,9.0,65.0,MDF/madera (referencia visual),Estimado,Forma simplificada; perforaciones de ajuste no levantadas.,SEL-VF-017_Soporte_extremo_rodillo.stl
+SEL-VF-018,Soporte_intermedio_cinta,4,54.0,9.0,39.0,MDF/madera (referencia visual),Estimado,,SEL-VF-018_Soporte_intermedio_cinta.stl
+SEL-VF-019,Base_servo,3,65.0,40.0,5.0,MDF/madera (referencia visual),Estimado,,SEL-VF-019_Base_servo.stl
+SEL-VF-020,Carcasa_servo,3,42.0,24.0,36.0,Componente comercial simplificado,Estimado,,SEL-VF-020_Carcasa_servo.stl
+SEL-VF-021,Paleta_desviadora,3,116.0,6.0,58.0,MDF/madera (referencia visual),Estimado,Posicion de reposo aproximada; giro no simulado.,SEL-VF-021_Paleta_desviadora.stl
+SEL-VF-022,Acople_desviador,3,20.0,20.0,56.0,Componente simplificado,Estimado,,SEL-VF-022_Acople_desviador.stl
+SEL-VF-023,Soporte_sensores,1,155.0,6.0,54.0,MDF/madera (referencia visual),Estimado,,SEL-VF-023_Soporte_sensores.stl
+SEL-VF-024,Sensor_cilindrico,3,18.0,42.0,18.0,Componente comercial simplificado,Estimado,Dos capacitivos y uno inductivo; modelo exterior aproximado.,SEL-VF-024_Sensor_cilindrico.stl
+SEL-VF-025,Motor_DC,1,30.0,35.0,30.0,Componente comercial simplificado,Estimado,,SEL-VF-025_Motor_DC.stl
+SEL-VF-026,Pantalla_LCD,1,6.0,80.0,36.0,Modulo comercial simplificado,Estimado,Junto al ingreso; dimensiones y posicion estimadas.,SEL-VF-026_Pantalla_LCD.stl
+SEL-VF-027,Soporte_camara,1,28.0,36.0,8.0,Soporte simplificado,Estimado,,SEL-VF-027_Soporte_camara.stl
+SEL-VF-028,Camara,1,24.0,28.0,15.0,Modulo comercial simplificado,Estimado,Ubicacion aproximada; sin detalle de conexiones.,SEL-VF-028_Camara.stl
