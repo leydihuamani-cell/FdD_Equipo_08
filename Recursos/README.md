@@ -1,53 +1,33 @@
 # Recursos de investigación – SELECTA
 
-## Introducción
+Esta sección reúne los recursos científicos, académicos, tecnológicos y gráficos consultados durante el desarrollo del proyecto SELECTA.
 
-Esta sección reúne los recursos bibliográficos, científicos y tecnológicos consultados durante el desarrollo del proyecto SELECTA, elaborado por el Equipo 08 del curso Fundamentos de Diseño de la Universidad Peruana Cayetano Heredia.
+## Recursos bibliográficos
 
-Los documentos recopilados sirvieron como antecedentes para la identificación de la problemática, la definición de requerimientos y el desarrollo de los módulos mecánico, electrónico y de software del prototipo.
+- [Artículos científicos](./Art%C3%ADculos%20cient%C3%ADficos/): investigaciones relacionadas con la gestión de residuos sólidos, sostenibilidad y economía circular.
 
-## Recursos consultados
+- [Patentes](./Patentes/): antecedentes tecnológicos sobre sistemas automatizados de reconocimiento y clasificación de residuos.
 
-| Categoría | Cantidad | Descripción | Acceso |
-|---|:---:|---|---|
-| Artículos científicos | 3 | Investigaciones sobre economía circular, gestión de residuos sólidos y desarrollo sostenible. | [Ver documentos](./Art%C3%ADculos%20cient%C3%ADficos/) |
-| Patentes | 6 | Antecedentes tecnológicos sobre sistemas automatizados de identificación y clasificación de residuos. | [Ver documentos](./Patentes/) |
-| Productos comerciales | 3 | Soluciones comerciales utilizadas como referencia para el diseño del prototipo. | [Ver documentos](./Productos%20comerciales/) |
-| Tesis de apoyo | 3 | Investigaciones académicas sobre segregación, contenedores inteligentes y automatización. | [Ver documentos](./Tesis%20de%20apoyo/) |
-| **Total** | **15** | **Recursos de investigación** | |
+- [Productos comerciales](./Productos%20comerciales/): soluciones tecnológicas empleadas como referencia para el diseño del prototipo.
 
-## Recursos complementarios
+- [Tesis de apoyo](./Tesis%20de%20apoyo/): investigaciones académicas relacionadas con la automatización y clasificación de residuos sólidos.
 
-- [Imágenes](./Im%C3%A1genes/): recursos gráficos y fotografías utilizados en el proyecto.
-- [Taller 03](./Taller_3/): evidencias gráficas originales de las investigaciones realizadas durante el ciclo.
+## Recursos gráficos
 
-## Aporte de la investigación al proyecto
+- [Imágenes](./Im%C3%A1genes/): fotografías y recursos visuales del proyecto SELECTA.
 
-La revisión de estos antecedentes permitió identificar los siguientes aspectos relevantes para el desarrollo de SELECTA:
+## Aporte al proyecto
 
-- Identificación de residuos mediante sensores y reconocimiento visual.
-- Incorporación de un sistema de pesaje.
-- Automatización del transporte y clasificación de materiales.
-- Diseño de depósitos independientes.
-- Monitoreo del nivel de llenado.
-- Desarrollo de una interfaz de usuario.
-- Promoción de la educación ambiental y la economía circular.
+Los recursos consultados proporcionan sustento científico y tecnológico para el desarrollo de los módulos mecánico, electrónico y de software, considerando criterios de funcionalidad, automatización y sostenibilidad ambiental.
 
-## Relación con los Objetivos de Desarrollo Sostenible
+## Objetivos de Desarrollo Sostenible
 
-El proyecto se relaciona principalmente con:
-
-- **ODS 12:** Producción y consumo responsables.
-- **ODS 11:** Ciudades y comunidades sostenibles.
-
-## Conclusión
-
-Los recursos recopilados proporcionan sustento científico, académico y tecnológico al desarrollo de SELECTA. Las soluciones estudiadas fueron consideradas como referencias para diseñar un prototipo educativo de clasificación automatizada de residuos sólidos, adaptado a los requerimientos y recursos disponibles del equipo.
+- ODS 11: Ciudades y comunidades sostenibles.
+- ODS 12: Producción y consumo responsables.
 
 ---
+**Fundamentos de Diseño – Equipo 08**
 
-**Proyecto SELECTA | Equipo 08**
+**Universidad Peruana Cayetano Heredia**
 
-Fundamentos de Diseño – 2026-2
-
-Universidad Peruana Cayetano Heredia
+**SELECTA – Separa hoy, transforma el mañana.**

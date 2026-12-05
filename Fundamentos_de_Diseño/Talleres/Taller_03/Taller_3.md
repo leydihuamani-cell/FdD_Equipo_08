@@ -28,7 +28,7 @@ El estudio señala que la inadecuada gestión de residuos genera problemas ambie
 
 <p align="center">
   <img
-    src="https://github.com/leydihuamani-cell/FdD_Equipo_08/blob/5290e572e73433d6c07d498dead7febc7bd09149/Recursos/Taller_3/patente%201.png?raw=true"
+    src="./Im%C3%A1genes/patente%201.png"
     width="400"
     alt="Esquema general de la máquina de vending inverso">
 </p>
@@ -50,7 +50,7 @@ Esta patente aporta al proyecto la posibilidad de automatizar la recepción, ide
 
 <p align="center">
   <img
-    src="https://github.com/leydihuamani-cell/FdD_Equipo_08/blob/6cb4c532ee1dbe37a51cb111d98034c9c9bfe0cc/Recursos/Taller_3/patente%202.1.png?raw=true"
+    src="./Im%C3%A1genes/patente%202.1.png"
     width="400"
     alt="Esquema del sistema de identificación, clasificación y procesamiento de envases">
 </p>
@@ -74,7 +74,7 @@ Esta propuesta aporta al proyecto un método de clasificación automática y alm
 
 <p align="center">
   <img
-    src="https://github.com/leydihuamani-cell/FdD_Equipo_08/blob/bca0e120019590e252e96998ca6228a32450e344/Recursos/Taller_3/patente3.jpeg?raw=true"
+    src="./Im%C3%A1genes/patente3.jpeg"
     width="400"
     alt="Esquema general del sistema inteligente de clasificación de residuos">
 </p>
@@ -138,7 +138,7 @@ Para el proyecto, esta tesis aporta una referencia tecnológica sobre la automat
 
 <p align="center">
   <img
-    src="https://github.com/leydihuamani-cell/FdD_Equipo_08/blob/96c0e06f685c722b19a7db7b5fb85307c66c2434/Recursos/Taller_3/Producto%201.jpeg?raw=true"
+    src="./Im%C3%A1genes/Producto%201.jpeg"
     width="400"
     alt="Biocrux Smart Bin">
 </p>
@@ -156,7 +156,7 @@ Su capacidad es de 60 a 100 L y está diseñado para residuos como botellas, lat
 
 <p align="center">
   <img
-    src="https://github.com/leydihuamani-cell/FdD_Equipo_08/blob/96c0e06f685c722b19a7db7b5fb85307c66c2434/Recursos/Taller_3/Producto%202.jpeg?raw=true"
+    src="./Im%C3%A1genes/Producto%202.jpeg"
     width="400"
     alt="TOMRA T100">
 </p>
@@ -174,7 +174,7 @@ Puede procesar hasta 60 envases o 21 cajas por minuto y está diseñada para rec
 
 <p align="center">
   <img
-    src="https://github.com/leydihuamani-cell/FdD_Equipo_08/blob/96c0e06f685c722b19a7db7b5fb85307c66c2434/Recursos/Taller_3/Producto%203.jpeg?raw=true"
+    src="./Im%C3%A1genes/Producto%203.jpeg"
     width="400"
     alt="Contenedor inteligente multirresiduo">
 </p>
