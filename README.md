@@ -70,15 +70,13 @@ Referencias
 
 ## 👥 Integrantes del Equipo  
 
-| Foto | Nombre | Rol | Intereses |
-|------|--------|-----|-----------|
-| <img src="https://github.com/leydihuamani-cell/FdD_Equipo_08/blob/fd4520faef31b742fe1f3ea0dce44b30f2f59c76/Recursos/Im%C3%A1genes/Xiomara.jpeg" width="90"/> | **Hernandez Aguilar Xiomara** | Líder del equipo | Innovación social, sostenibilidad |
-| <img src="https://github.com/leydihuamani-cell/FdD_Equipo_08/blob/fd4520faef31b742fe1f3ea0dce44b30f2f59c76/Recursos/Im%C3%A1genes/Patricia.png" width="90"/> | **Inoñan Alejo Patricia** | Responsable de investigación | Gestión ambiental, desarrollo comunitario |
-| <img src="https://github.com/leydihuamani-cell/FdD_Equipo_08/blob/fd4520faef31b742fe1f3ea0dce44b30f2f59c76/Recursos/Im%C3%A1genes/Briset.png
-" width="90"/> | **Garcia Vinces Brisette** | Diseñador/a | Diseño de prototipos, creatividad aplicada |
-| <img src="https://github.com/leydihuamani-cell/FdD_Equipo_08/blob/fd4520faef31b742fe1f3ea0dce44b30f2f59c76/Recursos/Im%C3%A1genes/Andrea.png" width="90"/> | **Torres Sanchez Andrea** | Encargado/a de documentación | Comunicación científica, redacción técnica |
-| <img src=" https://github.com/leydihuamani-cell/FdD_Equipo_08/blob/fd4520faef31b742fe1f3ea0dce44b30f2f59c76/Recursos/Im%C3%A1genes/Leydi.png" width="90"/> | **Huamani Huamani Leydi** | Programador/a - Modelador/a | Programación, análisis de datos, simulación |
-
+| Foto | Nombre | Carrera | Rol | Intereses |
+|------|--------|---------|-----|-----------|
+| <img src="Recursos/Im%C3%A1genes/Xiomara.jpeg" width="90"/> | **Hernandez Aguilar Xiomara** | Ingeniería Ambiental | Líder del equipo | Innovación social, sostenibilidad |
+| <img src="Recursos/Im%C3%A1genes/Patricia.png" width="90"/> | **Inoñan Alejo Patricia** | Ingeniería Industrial | Responsable de investigación | Gestión ambiental, desarrollo comunitario |
+| <img src="Recursos/Im%C3%A1genes/Briset.png" width="90"/> | **Garcia Vinces Brisette** | Ingeniería Informática | Diseñadora | Diseño de prototipos, creatividad aplicada |
+| <img src="Recursos/Im%C3%A1genes/Andrea.png" width="90"/> | **Torres Sanchez Andrea** | Ingeniería Industrial | Encargada de documentación | Comunicación científica, redacción técnica |
+| <img src="Recursos/Im%C3%A1genes/Leydi.png" width="90"/> | **Huamani Huamani Leydi** | Ingeniería Informática | Programadora - Modeladora | Programación, análisis de datos, simulación |
 ---
 
 ## 📌 Resumen Final  
