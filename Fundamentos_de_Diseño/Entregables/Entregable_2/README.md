@@ -1,8 +1,27 @@
 # Entregable 2 – SELECTA
 
-Documentación correspondiente al segundo entregable del proyecto SELECTA, desarrollado por el Equipo 08 del curso Fundamentos de Diseño.
+**Fundamentos de Diseño – Equipo 08**
 
-## Contenido
+El segundo entregable presenta el desarrollo conceptual del proyecto SELECTA, orientado al diseño de un sistema inteligente de clasificación automática de residuos sólidos.
 
-- Informe técnico.
-- Presentación del Entregable 2.
+## Contenido del informe técnico
+
+- Introducción.
+- Identificación de la problemática.
+- Estado de la tecnología.
+- Lista de exigencias.
+- Estructura de funciones.
+- Matriz morfológica.
+- Conceptos de solución.
+- Bocetos de las propuestas de diseño.
+- Evaluación de conceptos mediante la matriz de Pugh.
+- Referencias bibliográficas.
+
+## Documentación
+
+[Consultar informe técnico del Entregable 2 (PDF)](./Informe_Entregable_2.pdf)
+
+---
+**Universidad Peruana Cayetano Heredia**
+
+**SELECTA – Separa hoy, transforma el mañana.**
