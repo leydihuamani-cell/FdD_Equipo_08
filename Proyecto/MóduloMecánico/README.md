@@ -33,6 +33,3 @@ En esta sección se presenta la evolución del diseño mecánico del prototipo S
 - Bocetos y evidencias fotográficas.
 
 ---
-**Equipo 08 – Fundamentos de Diseño**
-
-**SELECTA – Separa hoy, transforma el mañana.**
